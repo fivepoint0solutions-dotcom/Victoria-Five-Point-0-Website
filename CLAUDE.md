@@ -57,7 +57,7 @@ Claude Duet, Claude Code, Claude Design, VS Code, Lovable (React, Vite, Tailwind
 - What matters most: quality, motion, interaction, animation and a polished, professional user experience. Classy and original, never template or "standard developer" look.
 - Use the project's own colour scheme consistently on every page. Colours are easy to change; quality, motion and interaction are not.
 - Nothing static: carry the site's signature animation through every page. Gradients, depth, contrast, stylish fonts, motion that keeps pages alive.
-- Softly rounded corners (no hard squares, no smooth pill buttons). Compact buttons and search bars, no dead space, generous phone spacing, photos edge to edge.
+- Corners vary with each design: soft, jagged, crooked, cut and more. Never every corner hard, never the same corner style on everything, no smooth pill buttons. Compact buttons and search bars, no dead space, generous phone spacing, photos edge to edge.
 - Strong separation between sections. Less reading. Don't repeat info that lives on another page; merge duplicate pages, nav items or features.
 - Reskin options must be genuinely different layouts, not the same structure recoloured.
 - Restyles: show phone and desktop previews of the new look first, deep screens included. Build only after I OK it.
